@@ -875,8 +875,8 @@ body.nav-open .mnav { opacity: 1; visibility: visible; transform: none; }
   transition: background .2s;
 }
 .logo-grid > div:hover { background: #fafbff; }
-.logo-grid img { max-width: 88%; max-height: 74%; width: auto; height: auto; object-fit: contain; filter: grayscale(1); opacity: .82; transition: filter .25s, opacity .25s; }
-.logo-grid > div:hover img { filter: none; opacity: 1; }
+.logo-grid img { max-width: 88%; max-height: 74%; width: auto; height: auto; object-fit: contain; transition: transform .25s; }
+.logo-grid > div:hover img { transform: scale(1.04); }
 .ref-note { margin-top: 20px; font-size: 13px; color: var(--muted); }
 
 /* =========================================================
